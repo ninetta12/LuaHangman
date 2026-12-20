@@ -2,7 +2,7 @@
 A hangman game that can be played in the terminal, made in Lua!
 
 <p align="center">
-  <img src="https://i.imgur.com/8m0b3ZP.png">
+  <img src="https://github.com/ninetta12/LuaHangman/blob/main/assets/Screenshot_20261220_132142.png?raw=true">
 </p>
 
 
