@@ -14,6 +14,6 @@ WrongGuesses = thisthinggg["WrongGuesses"] or 0
 if not WrongGuesses then return end
 
 
-print("assets/"..WrongGuesses..".png")
+print("assets/"..WrongGuesses..".txt")
 
 
