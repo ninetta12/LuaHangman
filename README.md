@@ -7,32 +7,26 @@ A hangman game that can be played in the terminal, made in Lua!
 
 
 # Install dependencies
-- ascii-image-converter (https://github.com/TheZoraiz/ascii-image-converter)
 - lua
 - dkjson
-
-ascii-image-converter has some extra steps to installing it for some package managers (see the ascii-image-converter repository)
-It's not required to run the game. If you don't install it, the game still works, but you won't see the hangman ascii art.
 
 ----
 **DNF** (for Fedora, etc)
 ```
 sudo dnf install lua luarocks && sudo luarocks install dkjson
 ```
-install ascii-image-converter here: https://github.com/TheZoraiz/ascii-image-converter
+
 
 ----
 **APT** (for Debian, Ubuntu, Mint, etc)
 ```
 sudo apt install lua luarocks && sudo luarocks install dkjson
-echo 'deb [trusted=yes] https://apt.fury.io/ascii-image-converter/ /' | sudo tee /etc/apt/sources.list.d/ascii-image-converter.list
-sudo apt update
-sudo apt install -y ascii-image-converter
+
 ```
 ----
 **BREW** (for Linux, macOS, etc)
 ```
-brew install TheZoraiz/ascii-image-converter/ascii-image-converter lua luarocks && luarocks install dkjson
+brew install lua luarocks && luarocks install dkjson
 ```
 ----
 # Installation
@@ -49,10 +43,7 @@ Run the game
 sh LuaHangman.sh
 ```
 -----
-Run the game without ascii-image-generator
-```
-lua LuaHangman.lua
-```
+
 # How to play
 type the letter you want to try at the end of the command that launches the game. Like this!
 ```
