@@ -211,5 +211,8 @@ if HangmanString == ChosenWord then
     return
 end
 
+
+os.execute("cat ".."assets/"..WrongGuesses..".txt")
+
 WriteData()
 
